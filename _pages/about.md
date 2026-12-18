@@ -36,7 +36,7 @@ In 2023, I attended the HCIX Research Club at the <a href="https://apex-group-hk
 
 <div class="news-scroll" tabindex="0" aria-label="News">
   <ul>
-    <li><em>2026.12</em>: 🎉🎉 Our work “Negotiating the Boundaries of AI Chatbots for Self-Care” was accepted by <a href="https://chi2027.acm.org/" target="_blank">CHI 2027</a>.</li>
+    <li><em>2026.12</em>: 🎉🎉 Our work <strong style="color: #0b2cd0">Negotiating the Boundaries of AI Chatbots for Self-Care</strong> was accepted by <a href="https://chi2027.acm.org/" target="_blank">CHI 2027</a>.</li>
 
     <li><em>2026.07</em>: 🎉🎉 Our work <a href="https://authors.elsevier.com/c/1nTm73pfaS30mF" target="_blank">AI-administered Neurocognitive Disorder Screening</a> was accepted by <a href="https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies" target="_blank">IJHCS</a>.</li>
 
@@ -58,7 +58,7 @@ In 2023, I attended the HCIX Research Club at the <a href="https://apex-group-hk
 
 <style>
   .news-scroll {
-    max-height: 350px;
+    max-height: 280px;
     overflow-y: auto;
     padding-right: 12px;
   }
