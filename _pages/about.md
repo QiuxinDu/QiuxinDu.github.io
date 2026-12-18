@@ -190,7 +190,7 @@ In 2023, I attended the HCIX Research Club at the <a href="https://apex-group-hk
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI 2024</div><img src='images/journey.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJHCS</div><img src='images/Code_Generated_Image.jpeg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **The Speculative Future of Conversational AI for Neurocognitive Disorder Screening: a Multi-Stakeholder Perspectiv** 
@@ -223,6 +223,12 @@ In 2023, I attended the HCIX Research Club at the <a href="https://apex-group-hk
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI 2024</div><img src='images/CHI2024.png' alt="sym" width="100%"></div></div>
+
+<div class='paper-box-text' markdown="1">
+
+**LightSword: A Customized Virtual Reality Exergame for Long-Term Cognitive Inhibition Training in Older Adults** 
+  
 <p style="margin-top: 20px;">CHI 2024</p>
 
 
