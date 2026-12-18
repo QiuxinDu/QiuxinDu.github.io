@@ -34,33 +34,86 @@ In 2023, I attended the HCIX Research Club at the <a href="https://apex-group-hk
 
 <h1>🔥 News</h1>
 
+<p class="news-hint">↓ Scroll for earlier news</p>
+
 <div class="news-scroll" tabindex="0" aria-label="News">
   <ul>
-    <li><em>2026.12</em>: 🎉🎉 Our work <strong style="color: #0b2cd0">Negotiating the Boundaries of AI Chatbots for Self-Care</strong> was accepted by <a href="https://chi2027.acm.org/" target="_blank">CHI 2027</a>.</li>
+    <li>
+      <em>2026.12</em>: 🎉🎉 Our work “Negotiating the Boundaries of AI Chatbots for Self-Care” was accepted by
+      <a href="https://chi2027.acm.org/" target="_blank" rel="noopener noreferrer">CHI 2027</a>.
+    </li>
 
-    <li><em>2026.07</em>: 🎉🎉 Our work <a href="https://authors.elsevier.com/c/1nTm73pfaS30mF" target="_blank">AI-administered Neurocognitive Disorder Screening</a> was accepted by <a href="https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies" target="_blank">IJHCS</a>.</li>
+    <li>
+      <em>2026.07</em>: 🎉🎉 Our work
+      <a href="https://authors.elsevier.com/c/1nTm73pfaS30mF" target="_blank" rel="noopener noreferrer">AI-administered Neurocognitive Disorder Screening</a>
+      was accepted by
+      <a href="https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies" target="_blank" rel="noopener noreferrer">IJHCS</a>.
+    </li>
 
-    <li><em>2026.05</em>: 🎉🎉 Our work <a href="https://discovery.ucl.ac.uk/id/eprint/10227785/" target="_blank">Is Conversational AI Taking Control?</a> was accepted by <a href="https://cui.acm.org/2026/submission/provocations" target="_blank">CUI 2026</a>.</li>
+    <li>
+      <em>2026.05</em>: 🎉🎉 Our work
+      <a href="https://discovery.ucl.ac.uk/id/eprint/10227785/" target="_blank" rel="noopener noreferrer">Is Conversational AI Taking Control?</a>
+      was accepted by
+      <a href="https://cui.acm.org/2026/submission/provocations" target="_blank" rel="noopener noreferrer">CUI 2026</a>.
+    </li>
 
-    <li><em>2026.02</em>: 🎉🎉 I started PhD at UCL, supported by the <a href="https://www.ucl.ac.uk/scholarships/research-excellence-scholarship" target="_blank">UCL Research Excellence Scholarship (UCL-RES)</a>.</li>
+    <li>
+      <em>2026.02</em>: 🎉🎉 I started PhD at UCL, supported by the
+      <a href="https://www.ucl.ac.uk/scholarships/research-excellence-scholarship" target="_blank" rel="noopener noreferrer">UCL Research Excellence Scholarship (UCL-RES)</a>.
+    </li>
 
-    <li><em>2025.08</em>: 🎉🎉 Our work Optimizing Locomotion Techniques in Virtual Reality was accepted by <a href="https://link.springer.com/journal/371" target="_blank">Visual Computer</a>.</li>
+    <li>
+      <em>2025.08</em>: 🎉🎉 Our work Optimizing Locomotion Techniques in Virtual Reality was accepted by
+      <a href="https://link.springer.com/journal/371" target="_blank" rel="noopener noreferrer">Visual Computer</a>.
+    </li>
 
-    <li><em>2024.10</em>: 🎉🎉 Our work <a href="https://link.springer.com/chapter/10.1007/978-981-96-3679-2_1" target="_blank">Motion Generation Review</a> was accepted by <a href="https://icxr.net/2024/index.html" target="_blank">ICXR 2024</a>.</li>
+    <li>
+      <em>2024.10</em>: 🎉🎉 Our work
+      <a href="https://link.springer.com/chapter/10.1007/978-981-96-3679-2_1" target="_blank" rel="noopener noreferrer">Motion Generation Review</a>
+      was accepted by
+      <a href="https://icxr.net/2024/index.html" target="_blank" rel="noopener noreferrer">ICXR 2024</a>.
+    </li>
 
-    <li><em>2024.09</em>: 🎉🎉 Our work <a href="https://dl.acm.org/doi/abs/10.1145/3710924" target="_blank">AI as a Bridge Across Ages</a> was accepted by <a href="https://cscw.acm.org/2025/" target="_blank">CSCW 2025</a>.</li>
+    <li>
+      <em>2024.09</em>: 🎉🎉 Our work
+      <a href="https://dl.acm.org/doi/abs/10.1145/3710924" target="_blank" rel="noopener noreferrer">AI as a Bridge Across Ages</a>
+      was accepted by
+      <a href="https://cscw.acm.org/2025/" target="_blank" rel="noopener noreferrer">CSCW 2025</a>.
+    </li>
 
-    <li><em>2024.05</em>: 🎉🎉 I have spent a wonderful week at <a href="https://chi2024.acm.org/" target="_blank">CHI 2024</a> in Hawaii. It was my pleasure to present <a href="https://dl.acm.org/doi/abs/10.1145/3613904.3642187" target="_blank">my work</a> and meet many new friends!</li>
+    <li>
+      <em>2024.05</em>: 🎉🎉 I have spent a wonderful week at
+      <a href="https://chi2024.acm.org/" target="_blank" rel="noopener noreferrer">CHI 2024</a>
+      in Hawaii. It was my pleasure to present
+      <a href="https://dl.acm.org/doi/abs/10.1145/3613904.3642187" target="_blank" rel="noopener noreferrer">my work</a>
+      and meet many new friends!
+    </li>
 
-    <li><em>2024.01</em>: 🎉🎉 Our work <a href="https://dl.acm.org/doi/abs/10.1145/3613904.3642187" target="_blank">LightSword</a> was accepted by <a href="https://chi2024.acm.org/" target="_blank">CHI 2024</a>.</li>
+    <li>
+      <em>2024.01</em>: 🎉🎉 Our work
+      <a href="https://dl.acm.org/doi/abs/10.1145/3613904.3642187" target="_blank" rel="noopener noreferrer">LightSword</a>
+      was accepted by
+      <a href="https://chi2024.acm.org/" target="_blank" rel="noopener noreferrer">CHI 2024</a>.
+    </li>
   </ul>
 </div>
 
 <style>
+  .news-hint {
+    margin: 0 0 8px;
+    color: #666;
+    font-size: 13px;
+  }
+
   .news-scroll {
+    box-sizing: border-box;
     max-height: 280px;
-    overflow-y: auto;
-    padding-right: 12px;
+    overflow-y: scroll;
+    padding: 16px 18px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    background: #fff;
+    scrollbar-gutter: stable;
   }
 
   .news-scroll ul {
@@ -69,8 +122,13 @@ In 2023, I attended the HCIX Research Club at the <a href="https://apex-group-hk
   }
 
   .news-scroll li {
-    margin-bottom: 12px;
+    margin-bottom: 14px;
     line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+
+  .news-scroll li:last-child {
+    margin-bottom: 0;
   }
 
   .news-scroll a {
@@ -82,19 +140,37 @@ In 2023, I attended the HCIX Research Club at the <a href="https://apex-group-hk
     text-decoration: underline;
   }
 
-  /* 细一点的滚动条 */
-  .news-scroll {
-    scrollbar-width: thin;
-    scrollbar-color: #ccc transparent;
+  .news-scroll:focus-visible {
+    outline: 2px solid #0b2cd0;
+    outline-offset: 3px;
   }
 
+  /* Chrome、Safari、Edge 的滚动条 */
   .news-scroll::-webkit-scrollbar {
-    width: 5px;
+    width: 12px;
+  }
+
+  .news-scroll::-webkit-scrollbar-track {
+    background: #eee;
+    border-radius: 8px;
   }
 
   .news-scroll::-webkit-scrollbar-thumb {
-    background: #ccc;
-    border-radius: 4px;
+    background: #888;
+    border: 2px solid #eee;
+    border-radius: 8px;
+  }
+
+  .news-scroll::-webkit-scrollbar-thumb:hover {
+    background: #555;
+  }
+
+  /* 不支持上述样式的浏览器 */
+  @supports not selector(::-webkit-scrollbar) {
+    .news-scroll {
+      scrollbar-width: auto;
+      scrollbar-color: #888 #eee;
+    }
   }
 </style>
 
@@ -114,19 +190,18 @@ In 2023, I attended the HCIX Research Club at the <a href="https://apex-group-hk
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI 2024</div><img src='images/CHI2024.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI 2024</div><img src='images/journey.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**LightSword: A Customized Virtual Reality Exergame for Long-Term Cognitive Inhibition Training in Older Adults** 
-  
-<p style="margin-top: 20px;">CHI 2024</p>
+**The Speculative Future of Conversational AI for Neurocognitive Disorder Screening: a Multi-Stakeholder Perspectiv** 
 
+<p style="margin-top: 20px;">IJHCS</p>
 
-<p style="margin-top: 20px;"><strong style="color: #0b2cd0">Qiuxin Du</strong>, Zhen Song, Haiyan Jiang, Xiaoying Wei, Dongdong Weng, Mingming Fan</p>
+<p style="margin-top: 20px;">Jiaxiong Hu, Ruowen Niu, <strong style="color: #0b2cd0">Qiuxin Du</strong>, Chenzhuo Xiang, Yirui Zuo, Jihong Jeung, Xiaojuan Ma </p>
 
-<p style="margin-top: 20px;">Developed an age-friendly VR exergame using Unity based on cognitive activation paradigms and adaptive difficulty algorithms. Conducted an eight-month user study with 12 older adults, demonstrating that the game improved cognitive performance in older adults, with benefits lasting for six months.</p>
+<p style="margin-top: 20px;">We interviewed 36 participants, including clinicians, individuals at risk of neurocognitive disorders, and their caregivers. Stakeholders hold divergent expectations and concerns regarding conversational AI (CAI)-supported NCD screening. We outline user journeys of human- and CAI-administered NCD screening and provide actionable design implications.</p>
 
-<p style="margin-top: 20px;"><a href="assets\pdf\CHI2024_CognitiveTraining.pdf" target="_blank" style="color: #0b2cd0;text-decoration: none">Paper</a> | <a href="https://drive.google.com/drive/home" target="_blank" style="color: #0b2cd0;text-decoration: none">Video</a> | Code | BibTex <strong><span class="show_paper_citations" data="3WQTKocAAAAJ:WF5omc3nYNoC"></span></strong></p>
+<p style="margin-top: 20px;"> Paper | Video | Code | BibTex <strong><span class="show_paper_citations" data="3WQTKocAAAAJ:WF5omc3nYNoC"></span></strong></p>
 
 </div>
 </div>
@@ -144,6 +219,18 @@ In 2023, I attended the HCIX Research Club at the <a href="https://apex-group-hk
 <p style="margin-top: 20px;">We developed a AI-powered VR game using UE aiming at bridging the gaps in inter-generational communication, which integrated the following AI features: LLM for the silence and awkwardness in communication, Text2Image for easy to express and easy to learn, Emotion visualization in VR avatars for bridging subtle emotional expressions and facilitating the development of closer relationships, Scene generation for enhanced focus and mood regulation. And then we conducted a probe-based participatory design study with twelve inter-generational pairs. </p>
 
 <p style="margin-top: 20px;"><a href="https://arxiv.org/abs/2410.17909" target="_blank" style="color: #0b2cd0;text-decoration: none">Paper</a> | <a href="https://drive.google.com/drive/home" target="_blank" style="color: #0b2cd0;text-decoration: none">Video</a> | Code | BibTex <strong><span class="show_paper_citations" data="3WQTKocAAAAJ:WF5omc3nYNoC"></span></strong></p>
+
+</div>
+</div>
+
+<p style="margin-top: 20px;">CHI 2024</p>
+
+
+<p style="margin-top: 20px;"><strong style="color: #0b2cd0">Qiuxin Du</strong>, Zhen Song, Haiyan Jiang, Xiaoying Wei, Dongdong Weng, Mingming Fan</p>
+
+<p style="margin-top: 20px;">Developed an age-friendly VR exergame using Unity based on cognitive activation paradigms and adaptive difficulty algorithms. Conducted an eight-month user study with 12 older adults, demonstrating that the game improved cognitive performance in older adults, with benefits lasting for six months.</p>
+
+<p style="margin-top: 20px;"><a href="assets\pdf\CHI2024_CognitiveTraining.pdf" target="_blank" style="color: #0b2cd0;text-decoration: none">Paper</a> | <a href="https://drive.google.com/drive/home" target="_blank" style="color: #0b2cd0;text-decoration: none">Video</a> | Code | BibTex <strong><span class="show_paper_citations" data="3WQTKocAAAAJ:WF5omc3nYNoC"></span></strong></p>
 
 </div>
 </div>
