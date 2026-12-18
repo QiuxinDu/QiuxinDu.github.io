@@ -107,7 +107,7 @@ In 2023, I attended the HCIX Research Club at the <a href="https://apex-group-hk
 
   .news-scroll {
     box-sizing: border-box;
-    max-height: 280px;
+    max-height: 240px;
     overflow-y: scroll;
     padding: 16px 18px;
     border: 1px solid #bbb;
