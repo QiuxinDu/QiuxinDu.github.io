@@ -32,10 +32,76 @@ In 2024, I was a research intern at <a href="https://hkust.edu.hk/" target="_bla
 In 2023, I attended the HCIX Research Club at the <a href="https://apex-group-hkust.netlify.app/" target="_blank" style="color: #0b2cd0;text-decoration: none">APEX Lab of HKUST</a>, supervised by <a href="https://www.mingmingfan.com/" target="_blank" style="color: #0b2cd0;text-decoration: none">Dr. Mingming Fan</a>, independently supporting a HCI project.</p>
 
 
+<h1>🔥 News</h1>
+
+<div class="news-scroll" tabindex="0" aria-label="News">
+  <ul>
+    <li><em>2026.12</em>: 🎉🎉 Our work “Negotiating the Boundaries of AI Chatbots for Self-Care” was accepted by <a href="https://chi2027.acm.org/" target="_blank">CHI 2027</a>.</li>
+
+    <li><em>2026.07</em>: 🎉🎉 Our work <a href="https://authors.elsevier.com/c/1nTm73pfaS30mF" target="_blank">AI-administered Neurocognitive Disorder Screening</a> was accepted by <a href="https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies" target="_blank">IJHCS</a>.</li>
+
+    <li><em>2026.05</em>: 🎉🎉 Our work <a href="https://discovery.ucl.ac.uk/id/eprint/10227785/" target="_blank">Is Conversational AI Taking Control?</a> was accepted by <a href="https://cui.acm.org/2026/submission/provocations" target="_blank">CUI 2026</a>.</li>
+
+    <li><em>2026.02</em>: 🎉🎉 I started PhD at UCL, supported by the <a href="https://www.ucl.ac.uk/scholarships/research-excellence-scholarship" target="_blank">UCL Research Excellence Scholarship (UCL-RES)</a>.</li>
+
+    <li><em>2025.08</em>: 🎉🎉 Our work Optimizing Locomotion Techniques in Virtual Reality was accepted by <a href="https://link.springer.com/journal/371" target="_blank">Visual Computer</a>.</li>
+
+    <li><em>2024.10</em>: 🎉🎉 Our work <a href="https://link.springer.com/chapter/10.1007/978-981-96-3679-2_1" target="_blank">Motion Generation Review</a> was accepted by <a href="https://icxr.net/2024/index.html" target="_blank">ICXR 2024</a>.</li>
+
+    <li><em>2024.09</em>: 🎉🎉 Our work <a href="https://dl.acm.org/doi/abs/10.1145/3710924" target="_blank">AI as a Bridge Across Ages</a> was accepted by <a href="https://cscw.acm.org/2025/" target="_blank">CSCW 2025</a>.</li>
+
+    <li><em>2024.05</em>: 🎉🎉 I have spent a wonderful week at <a href="https://chi2024.acm.org/" target="_blank">CHI 2024</a> in Hawaii. It was my pleasure to present <a href="https://dl.acm.org/doi/abs/10.1145/3613904.3642187" target="_blank">my work</a> and meet many new friends!</li>
+
+    <li><em>2024.01</em>: 🎉🎉 Our work <a href="https://dl.acm.org/doi/abs/10.1145/3613904.3642187" target="_blank">LightSword</a> was accepted by <a href="https://chi2024.acm.org/" target="_blank">CHI 2024</a>.</li>
+  </ul>
+</div>
+
+<style>
+  .news-scroll {
+    max-height: 350px;
+    overflow-y: auto;
+    padding-right: 12px;
+  }
+
+  .news-scroll ul {
+    margin: 0;
+    padding-left: 22px;
+  }
+
+  .news-scroll li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+  }
+
+  .news-scroll a {
+    color: #0b2cd0;
+    text-decoration: none;
+  }
+
+  .news-scroll a:hover {
+    text-decoration: underline;
+  }
+
+  /* 细一点的滚动条 */
+  .news-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: #ccc transparent;
+  }
+
+  .news-scroll::-webkit-scrollbar {
+    width: 5px;
+  }
+
+  .news-scroll::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 4px;
+  }
+</style>
 
 
-# 🔥 News
 
+<!-- # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Our work “Negotiating the Boundaries of AI Chatbots for Self-Care” was accepted by <a href="https://chi2027.acm.org/" target="_blank" style="color: #0b2cd0;text-decoration: none">CHI 2027</a>.
 - *2026.07*: &nbsp;🎉🎉 Our work <a href="https://authors.elsevier.com/c/1nTm73pfaS30mF" target="_blank" style="color: #0b2cd0;text-decoration: none">AI-administered Neurocognitive Disorder Screening</a> was accepted by <a href="https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies" target="_blank" style="color: #0b2cd0;text-decoration: none">IJHCS</a>.
 - *2026.05*: &nbsp;🎉🎉 Our work <a href="https://discovery.ucl.ac.uk/id/eprint/10227785/" target="_blank" style="color: #0b2cd0;text-decoration: none">Is Conversational AI Taking Control?</a> was accepted by <a href="https://cui.acm.org/2026/submission/provocations" style="color: #0b2cd0;text-decoration: none">CUI 2026</a>.
 - *2026.02*: &nbsp;🎉🎉 I started PhD at UCL, supported by the <a href="https://www.ucl.ac.uk/scholarships/research-excellence-scholarship" target="_blank" style="color: #0b2cd0;text-decoration: none">UCL Research Excellence Scholarship(UCL-RES)</a>.
@@ -44,7 +110,7 @@ In 2023, I attended the HCIX Research Club at the <a href="https://apex-group-hk
 - *2024.09*: &nbsp;🎉🎉 Our work <a href="https://dl.acm.org/doi/abs/10.1145/3710924" target="_blank" style="color: #0b2cd0;text-decoration: none">AI as a Bridge Across Ages</a> was accepted by <a href="https://cscw.acm.org/2025/" target="_blank" style="color: #0b2cd0;text-decoration: none">CSCW 2025</a>.  
 - *2024.05*: &nbsp;🎉🎉 I have spent a wonderful week at <a href="https://ieeevr.org/2023/" target="_blank" style="color: #0b2cd0;text-decoration: none">CHI 2024</a> in Hawaii. It was my pleasure to present <a href="https://dl.acm.org/doi/abs/10.1145/3613904.3642187" target="_blank" style="color: #0b2cd0;text-decoration: none">my work</a> and meet many new friends!
 - *2024.01*: &nbsp;🎉🎉 Our work <a href="https://dl.acm.org/doi/abs/10.1145/3613904.3642187" target="_blank" style="color: #0b2cd0;text-decoration: none">LightSword</a> was accepted by <a href="https://chi2024.acm.org/" target="_blank" style="color: #0b2cd0;text-decoration: none">CHI 2024</a>. 
-
+ -->
 
 # 📝 Publications 
 
